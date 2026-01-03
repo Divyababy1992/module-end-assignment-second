@@ -1,0 +1,51 @@
+body{
+    background-image: url(/images/png-clipart-green-optical-illusion-light-transparency-and-translucency-shooting-star-background-computer-wallpaper-desktop-wallpaper-thumbnail.png);
+}
+
+.container{
+    border: 3px solid green;
+    width: 631px;
+    margin-left: 431px;
+    margin-top: 50px;
+    height: 670px;
+    box-shadow: 5px 5px 15px seagreen;
+    border-radius: 31px;
+}
+h1{
+    text-align: center;
+}
+.form label{
+    margin-left: 73px;
+    
+}
+.form input{
+    margin-left: 73px;
+    width: 500px;
+    height: 31px;
+    padding: 10px;
+    
+}
+.check{
+    display: flex;
+    margin-left: 73px;
+}
+button{
+    margin-left: 80px;
+    width: 500px;
+    height: 31px;
+    margin-top: 31px;
+    background-color: green;
+    color: antiquewhite;
+    border-radius: 10px;
+}
+.check label{
+    margin-top: 10px;
+}
+button:hover{
+    background-color: antiquewhite;
+    color: green;
+    cursor: pointer;
+}
+label{
+    font-size: larger;
+}
